@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuscaPet Vital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root { --primary: #008080; --secondary: #d35400; --dark: #2c3e50; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; }
+        .card { background: white; width: 100%; max-width: 380px; border-radius: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden; }
+        .header { background: var(--primary); color: white; padding: 35px 20px; text-align: center; border-bottom: 5px solid var(--secondary); }
+        .header i { font-size: 50px; margin-bottom: 10px; display: block; }
+        .header h1 { margin: 0; font-size: 22px; text-transform: uppercase; letter-spacing: 2px; }
+        .content { padding: 30px 25px; }
+        .field { margin-bottom: 25px; display: flex; align-items: flex-start; gap: 15px; }
+        .field i { color: var(--primary); font-size: 1.4rem; margin-top: 3px; width: 25px; text-align: center; }
+        .label { font-size: 11px; color: #999; text-transform: uppercase; font-weight: 700; margin-bottom: 4px; }
+        .value { font-size: 17px; color: var(--dark); font-weight: 600; line-height: 1.4; }
+        .btn-call { display: flex; align-items: center; justify-content: center; gap: 10px; background: #25d366; color: white; text-decoration: none; padding: 18px; border-radius: 50px; font-weight: bold; margin-top: 10px; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3); }
+        .footer { text-align: center; padding: 25px; background: #fafafa; font-size: 11px; color: #bbb; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-shield-cat"></i>
+            <h1>BUSCAPET VITAL</h1>
+        </div>
+        <div class="content">
+            <div class="field">
+                <i class="fa-solid fa-paw"></i>
+                <div><div class="label">Mascota</div><div class="value">Nombre Mascota</div></div>
+            </div>
+            <div class="field">
+                <i class="fa-solid fa-user-large"></i>
+                <div><div class="label">Propietario</div><div class="value">Nombre del Dueño</div></div>
+            </div>
+            <div class="field">
+                <i class="fa-solid fa-notes-medical"></i>
+                <div><div class="label">Información Crítica</div><div class="value">Alérgico, medicación o dirección.</div></div>
+            </div>
+            
+            <a href="tel:+34600000000" class="btn-call">
+                <i class="fa-solid fa-phone-flip"></i> LLAMAR AL DUEÑO
+            </a>
+        </div>
+        <div class="footer">
+            SISTEMA DE IDENTIFICACIÓN PASIVA • BUSCAPET.ONLINE
+        </div>
+    </div>
+</body>
+</html>
